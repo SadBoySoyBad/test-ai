@@ -1,0 +1,11 @@
+httpx[http2]==0.27.2
+trafilatura==1.9.0
+beautifulsoup4==4.12.3
+readability-lxml==0.8.1
+# lxml pinned to a range compatible with trafilatura 1.9.0
+lxml>=4.9.4,<5.2.0
+sentence-transformers==3.0.1
+hdbscan==0.8.38.post1
+scikit-learn==1.5.1
+numpy==2.1.1
+matplotlib==3.9.0

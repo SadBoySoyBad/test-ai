@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Editors/OS
+.DS_Store
+Thumbs.db
+
+# Local config and secrets
+.env
+
+# Data artifacts (keep seed list only)
+data/*.npy
+data/*.json
+!data/seed_rss.txt
+
+# HuggingFace/transformers caches
+~/.cache/huggingface/
+**/.huggingface/

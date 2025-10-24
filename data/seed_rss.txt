@@ -1,0 +1,47 @@
+# --- สื่อกระแสหลัก / พาดหัวรวม ---
+https://www.thairath.co.th/rss/news
+https://www.matichon.co.th/feed
+https://www.khaosod.co.th/feed
+https://mgronline.com/rss/latestnews.xml
+https://www.dailynews.co.th/rss.xml
+https://www.bangkokbiznews.com/rss/feed
+https://www.naewna.com/rss/
+https://www.prachachat.net/feed
+https://www.posttoday.com/rss/src/breakingnews.xml
+https://www.bangkokpost.com/rss/data/news.xml
+https://news.sanook.com/rss/
+
+
+# --- การเมือง / เศรษฐกิจ ---
+https://www.thansettakij.com/rss/feed
+https://www.isranews.org/rss/rss-feed
+https://www.thaipbs.or.th/rss/news/politics
+https://www.thaipbs.or.th/rss/news/economy
+https://www.mcot.net/rss/เศรษฐกิจ
+https://www.nationthailand.com/rss
+
+# --- ต่างประเทศ (ฉบับไทย) ---
+https://www.thairath.co.th/rss/foreign
+https://www.bangkokpost.com/rss/data/world.xml
+https://www.khaosod.co.th/foreign/feed
+https://www.bangkokpost.com/rss/data/most-recent.xml
+
+
+# --- บันเทิง / กีฬา / ไลฟ์สไตล์ ---
+https://www.thairath.co.th/rss/entertain
+https://www.dailynews.co.th/rss/entertainment.xml
+https://www.khaosod.co.th/entertainment/feed
+https://www.thairath.co.th/rss/sport
+https://www.dailynews.co.th/rss/sport.xml
+
+# --- เทคโนโลยี / ไอที ---
+https://www.thairath.co.th/rss/digital
+https://www.beartai.com/feed
+https://www.prachachat.net/ict/feed
+https://www.blognone.com/atom.xml
+
+
+# --- ภาครัฐ / ประกาศ / วิทยาศาสตร์ ---
+https://www.thaigov.go.th/rss/news.xml
+https://www.nstda.or.th/th/feed
+https://www.moc.go.th/rss/feed
